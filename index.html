@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Partículas Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Partículas con Repulsión/Atracción</h1>
+        <div class="controls">
+            <button id="toggleMode">Modo: Repulsión</button>
+            <button id="reset">Reiniciar Partículas</button>
+            <span id="particleCount">Partículas: 50</span>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div class="instructions">
+            <p><strong>Instrucciones:</strong></p>
+            <p>• Mueve el mouse sobre el canvas para interactuar con las partículas</p>
+            <p>• Haz clic en "Modo" para cambiar entre Repulsión y Atracción</p>
+            <p>• Las partículas rebotan en los bordes del canvas</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
